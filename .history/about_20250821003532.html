@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collège Moderne - À propos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        
+/* About Page Styles */
+.page-header {
+    padding: 120px 0 60px;
+    text-align: center;
+    background: linear-gradient(rgba(10, 36, 99, 0.8), rgba(10, 36, 99, 0.8)), url('../assets/images/about-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--light-color);
+    margin-top: 70px;
+}
+
+.page-header h1 {
+    font-family: var(--font-secondary);
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 100%;
+    background-color: var(--secondary-color);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.timeline-year {
+    width: 100px;
+    height: 100px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+    font-weight: 600;
+    z-index: 1;
+}
+
+.timeline-content {
+    width: calc(50% - 80px);
+    padding: 20px;
+    background-color: var(--light-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    order: -1;
+}
+
+.timeline-content h3 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+/* Team Section */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.team-card {
+    background-color: var(--light-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.team-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.team-card:hover .team-image img {
+    transform: scale(1.1);
+}
+
+.team-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.team-info h3 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.team-info span {
+    display: block;
+    color: var(--secondary-color);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.team-info p {
+    color: var(--gray-dark);
+    font-size: 0.9rem;
+}
+
+/* Gallery Section */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    height: 250px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    color: var(--light-color);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.gallery-item:hover .gallery-caption {
+    opacity: 1;
+}
+
+/* Responsive Timeline */
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 40px;
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+    }
+    
+    .timeline-year {
+        margin-bottom: 20px;
+    }
+    
+    .timeline-content {
+        width: calc(100% - 80px);
+        margin-left: 80px;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-content {
+        order: 1;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .page-header p {
+        font-size: 1rem;
+    }
+    
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Header (identique à index.html) -->
+    <header class="header">
+        <!-- ... même code que index.html ... -->
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>À propos de notre collège</h1>
+            <p>Découvrez notre histoire, notre mission et notre équipe</p>
+        </div>
+    </section>
+
+    <!-- Histoire -->
+    <section class="history section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Histoire</h2>
+                <p>Plus de 35 ans d'excellence éducative</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1985</div>
+                    <div class="timeline-content">
+                        <h3>Fondation du Collège Moderne</h3>
+                        <p>Créé par un groupe d'éducateurs visionnaires, le collège ouvre ses portes avec 120 élèves et 8 enseignants.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">1995</div>
+                    <div class="timeline-content">
+                        <h3>Première extension</h3>
+                        <p>Construction d'un nouveau bâtiment pour accueillir les laboratoires scientifiques et une bibliothèque moderne.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2005</div>
+                    <div class="timeline-content">
+                        <h3>Certification internationale</h3>
+                        <p>Le collège obtient la certification ISO pour la qualité de son enseignement et de ses infrastructures.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3>Transition numérique</h3>
+                        <p>Mise en place d'un environnement numérique de travail complet et modernisation des méthodes pédagogiques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe -->
+    <section class="team section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Équipe</h2>
+                <p>Des professionnels dévoués à l'éducation</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/directeur.jpg" alt="Directeur du collège">
+                    </div>
+                    <div class="team-info">
+                        <h3>Pierre Lefèvre</h3>
+                        <span>Directeur</span>
+                        <p>20 ans d'expérience dans l'éducation, diplômé en sciences de l'éducation.</p>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/conseiller.jpg" alt="CPE">
+                    </div>
+                    <div class="team-info">
+                        <h3>Sophie Martin</h3>
+                        <span>Conseillère principale d'éducation</span>
+                        <p>Spécialiste de la vie scolaire et de l'accompagnement des élèves.</p>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="../assets/images/proviseur.jpg" alt="Proviseur adjoint">
+                    </div>
+                    <div class="team-info">
+                        <h3>Jean Dubois</h3>
+                        <span>Proviseur adjoint</span>
+                        <p>En charge des questions pédagogiques et des programmes scolaires.</p>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="../assets/images/intendant.jpg" alt="Intendant">
+                    </div>
+                    <div class="team-info">
+                        <h3>Marie Lambert</h3>
+                        <span>Intendante</span>
+                        <p>Gestion des ressources matérielles et financières de l'établissement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section class="infrastructure section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Installations</h2>
+                <p>Un environnement moderne pour un apprentissage optimal</p>
+            </div>
+            
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="../assets/images/batiment-a.jpg" alt="Bâtiment A">
+                    <div class="gallery-caption">Bâtiment principal (salles de classe)</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="../assets/images/lab-sciences.jpg" alt="Laboratoire de sciences">
+                    <div class="gallery-caption">Laboratoire de sciences</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="../assets/images/bibliotheque.jpg" alt="Bibliothèque">
+                    <div class="gallery-caption">Bibliothèque avec espace de lecture</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="../assets/images/cantine.jpg" alt="Cantine">
+                    <div class="gallery-caption">Restaurant scolaire</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="../assets/images/cdi.jpg" alt="CDI">
+                    <div class="gallery-caption">Centre de documentation</div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="../assets/images/gymnase.jpg" alt="Gymnase">
+                    <div class="gallery-caption">Gymnase et installations sportives</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (identique à index.html) -->
+    <footer class="footer">
+        <!-- ... même code que index.html ... -->
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script src="darkmode.js"></script>
+</body>
+</html>

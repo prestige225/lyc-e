@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collège Moderne - Formations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Programs Page Styles */
+.detailed-programs {
+    background-color: var(--light-color);
+}
+
+.program-accordion {
+    margin-bottom: 20px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.accordion-header {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.accordion-header:hover {
+    background-color: var(--accent-color);
+}
+
+.accordion-header h2 {
+    font-family: var(--font-secondary);
+    font-size: 1.5rem;
+}
+
+.accordion-header i {
+    transition: var(--transition);
+}
+
+.accordion-header.active i {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.accordion-content.open {
+    max-height: 2000px; /* Valeur suffisamment grande */
+}
+
+.program-details {
+    display: flex;
+    gap: 40px;
+    padding: 30px;
+}
+
+.program-description {
+    flex: 1;
+}
+
+.program-description h3 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin: 20px 0 15px;
+}
+
+.program-description ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.program-description li {
+    margin-bottom: 8px;
+}
+
+.program-structure {
+    flex: 1;
+}
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.subject-card {
+    background-color: var(--gray-light);
+    padding: 20px;
+    border-radius: var(--border-radius);
+}
+
+.subject-card h4 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.subject-card p {
+    color: var(--secondary-color);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.subject-card ul {
+    padding-left: 15px;
+}
+
+.subject-card li {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: var(--gray-dark);
+}
+
+.program-testimonials {
+    padding: 0 30px 30px;
+}
+
+.program-testimonials h3 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.testimonial-item {
+    background-color: var(--gray-light);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    font-style: italic;
+    position: relative;
+}
+
+.testimonial-item::before {
+    content: '"';
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 3rem;
+    color: rgba(10, 36, 99, 0.1);
+    font-family: serif;
+}
+
+.author {
+    text-align: right;
+    font-weight: 500;
+    margin-top: 15px;
+    color: var(--primary-color);
+}
+
+/* Options & Activities */
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.option-card {
+    background-color: var(--light-color);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.option-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.option-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background-color: rgba(10, 36, 99, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.option-icon i {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+}
+
+.option-card h3 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.option-card ul {
+    text-align: left;
+}
+
+.option-card li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--gray-dark);
+}
+
+/* Orientation Section */
+.orientation-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.orientation-text {
+    flex: 1;
+}
+
+.orientation-text h2 {
+    font-family: var(--font-secondary);
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.orientation-text p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.orientation-image {
+    flex: 1;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.orientation-image img {
+    width: 100%;
+    height: auto;
+    transition: var(--transition);
+}
+
+.orientation-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .program-details {
+        flex-direction: column;
+    }
+    
+    .orientation-content {
+        flex-direction: column;
+    }
+    
+    .orientation-text, .orientation-image {
+        flex: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .accordion-header {
+        padding: 15px 20px;
+    }
+    
+    .program-details, .program-testimonials {
+        padding: 20px;
+    }
+    
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .accordion-header h2 {
+        font-size: 1.3rem;
+    }
+    
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Header (identique aux autres pages) -->
+    <header class="header">
+        <!-- ... même code que index.html ... -->
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Formations</h1>
+            <p>Découvrez notre offre pédagogique complète</p>
+        </div>
+    </section>
+
+    <!-- Filières détaillées -->
+    <section class="detailed-programs section-padding">
+        <div class="container">
+            <!-- Filière Scientifique -->
+            <div class="program-accordion" id="scientifique">
+                <div class="accordion-header">
+                    <h2>Filière Scientifique</h2>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="program-details">
+                        <div class="program-description">
+                            <h3>Présentation</h3>
+                            <p>La filière scientifique offre une formation rigoureuse en sciences fondamentales (mathématiques, physique-chimie, sciences de la vie et de la Terre) tout en maintenant un enseignement littéraire de qualité. Elle prépare aux études supérieures dans les domaines scientifiques, technologiques et de la santé.</p>
+                            
+                            <h3>Objectifs</h3>
+                            <ul>
+                                <li>Développer une solide culture scientifique</li>
+                                <li>Acquérir des méthodes de raisonnement rigoureuses</li>
+                                <li>Préparer aux études supérieures scientifiques</li>
+                                <li>Stimuler la curiosité et l'esprit de recherche</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="program-structure">
+                            <h3>Structure du programme</h3>
+                            <div class="subjects-grid">
+                                <div class="subject-card">
+                                    <h4>Mathématiques</h4>
+                                    <p>6h/semaine</p>
+                                    <ul>
+                                        <li>Algèbre et analyse</li>
+                                        <li>Géométrie</li>
+                                        <li>Probabilités</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="subject-card">
+                                    <h4>Physique-Chimie</h4>
+                                    <p>5h/semaine</p>
+                                    <ul>
+                                        <li>Mécanique</li>
+                                        <li>Électricité</li>
+                                        <li>Chimie organique</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="subject-card">
+                                    <h4>Sciences de la Vie</h4>
+                                    <p>4h/semaine</p>
+                                    <ul>
+                                        <li>Biologie cellulaire</li>
+                                        <li>Génétique</li>
+                                        <li>Écologie</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="subject-card">
+                                    <h4>Options</h4>
+                                    <p>3h/semaine</p>
+                                    <ul>
+                                        <li>Informatique</li>
+                                        <li>Sciences de l'ingénieur</li>
+                                        <li>Mathématiques expertes</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="program-testimonials">
+                        <h3>Témoignages d'élèves</h3>
+                        <div class="testimonial-slider">
+                            <div class="testimonial-item">
+                                <p>"La filière scientifique m'a offert une excellente préparation pour mes études de médecine. Les projets pratiques étaient particulièrement enrichissants."</p>
+                                <div class="author">- Emma, promotion 2022</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Filière Littéraire -->
+            <div class="program-accordion" id="litteraire">
+                <div class="accordion-header">
+                    <h2>Filière Littéraire</h2>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <!-- Contenu similaire à la filière scientifique -->
+                </div>
+            </div>
+            
+            <!-- Filière Économique -->
+            <div class="program-accordion" id="economique">
+                <div class="accordion-header">
+                    <h2>Filière Économique</h2>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <!-- Contenu similaire à la filière scientifique -->
+                </div>
+            </div>
+            
+            <!-- Filière Technologique -->
+            <div class="program-accordion" id="technologique">
+                <div class="accordion-header">
+                    <h2>Filière Technologique</h2>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <!-- Contenu similaire à la filière scientifique -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Options et activités -->
+    <section class="options-activities section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Options & Activités</h2>
+                <p>Enrichissez votre parcours scolaire</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Langues Vivantes</h3>
+                    <ul>
+                        <li>Anglais (obligatoire)</li>
+                        <li>Espagnol</li>
+                        <li>Allemand</li>
+                        <li>Chinois</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Arts</h3>
+                    <ul>
+                        <li>Arts plastiques</li>
+                        <li>Théâtre</li>
+                        <li>Musique</li>
+                        <li>Cinéma</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Sports</h3>
+                    <ul>
+                        <li>Section sportive football</li>
+                        <li>Natation</li>
+                        <li>Escalade</li>
+                        <li>Basketball</li>
+                    </ul>
+                </div>
+                
+                <div class="option-card">
+                    <div class="option-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Technologie</h3>
+                    <ul>
+                        <li>Programmation</li>
+                        <li>Robotique</li>
+                        <li>Impression 3D</li>
+                        <li>Médias numériques</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Orientation -->
+    <section class="orientation section-padding">
+        <div class="container">
+            <div class="orientation-content">
+                <div class="orientation-text">
+                    <h2>Service d'Orientation</h2>
+                    <p>Notre conseillère d'orientation aide chaque élève à construire son projet personnel et professionnel à travers des entretiens individuels, des tests d'orientation et des informations sur les métiers et les formations.</p>
+                    <a href="contact.html" class="btn">Prendre rendez-vous</a>
+                </div>
+                <div class="orientation-image">
+                    <img src="../assets/images/orientation.jpg" alt="Conseillère d'orientation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (identique aux autres pages) -->
+    <footer class="footer">
+        <!-- ... même code que index.html ... -->
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/darkmode.js"></script>
+    <script src="accordion.js"></script>
+</body>
+</html>

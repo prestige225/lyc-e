@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collège Moderne - Accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logochat.png" alt="Logo Collège Moderne">
+                <span>Collège Moderne</span>
+            </a>
+            
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Accueil</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">À propos</a></li>
+                    <li class="nav-item"><a href="programs.html" class="nav-link">Formations</a></li>
+                    <li class="nav-item"><a href="news.html" class="nav-link">Actualités</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                    <span class="toggle-ball"></span>
+                </div>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero">
+        <div class="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/groupe-de-cinq-etudiants-africains-passant-du-temps-ensemble-sur-le-campus-de-la-cour-de-l-universite-amis-afro-noirs-etudiant-le-theme-de-l-education.jpg" alt="Étudiants dans la cour">
+                    <div class="carousel-caption">
+                        <h1>Excellence Éducative</h1>
+                        <p>Un environnement propice à l'apprentissage et à l'épanouissement</p>
+                        <a href="programs.html" class="btn">Découvrir nos formations</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/scientifique-afro-americaine-tenant-un-tube-a-essai-au-laboratoire.jpg" alt="Laboratoire scientifique">
+                    <div class="carousel-caption">
+                        <h1>Innovation Pédagogique</h1>
+                        <p>Des méthodes modernes pour préparer les leaders de demain</p>
+                        <a href="about.html" class="btn">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/des-amis-qui-s-entrainent-ensemble-a-l-exterieur.jpg" alt="Équipe sportive">
+                    <div class="carousel-caption">
+                        <h1>Vie Étudiante Épanouie</h1>
+                        <p>Équilibre entre études et activités parascolaires</p>
+                        <a href="news.html" class="btn">Voir nos activités</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-control next"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-indicators"></div>
+        </div>
+    </section>
+
+    <!-- Présentation -->
+    <section class="presentation section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Bienvenue au Collège Moderne</h2>
+                <p>Établissement d'excellence depuis 1985</p>
+            </div>
+            
+            <div class="presentation-content">
+                <div class="presentation-text">
+                    <p>Fondé en 1985, le Collège Moderne s'est imposé comme une référence dans l'éducation secondaire, combinant tradition académique et innovation pédagogique. Notre mission est de former des citoyens éclairés, curieux et responsables.</p>
+                    
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Excellence</h3>
+                            <p>Nous visons l'excellence dans tous les domaines d'apprentissage.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-users"></i>
+                            <h3>Communauté</h3>
+                            <p>Un environnement bienveillant et inclusif pour tous.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-lightbulb"></i>
+                            <h3>Innovation</h3>
+                            <p>Méthodes pédagogiques modernes et adaptées.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-heart"></i>
+                            <h3>Épanouissement</h3>
+                            <p>Développement intégral de chaque élève.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="presentation-image">
+                    <img src="images/etudiant-diplome-smiley-coup-moyen.jpg" alt="Cour du collège">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filières -->
+    <section class="programs section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Filières</h2>
+                <p>Des parcours adaptés à chaque ambition</p>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Scientifique</h3>
+                    <p>Une formation rigoureuse en sciences fondamentales avec options avancées en physique, chimie et biologie.</p>
+                    <a href="programs.html#scientifique" class="btn-outline">En savoir plus</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Littéraire</h3>
+                    <p>Exploration approfondie des langues, littératures et sciences humaines avec une ouverture internationale.</p>
+                    <a href="programs.html#litteraire" class="btn-outline">En savoir plus</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Économique</h3>
+                    <p>Compréhension des mécanismes économiques et sociaux avec initiation aux sciences politiques.</p>
+                    <a href="programs.html#economique" class="btn-outline">En savoir plus</a>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Technologique</h3>
+                    <p>Approche pratique des sciences industrielles et du numérique avec projets concrets.</p>
+                    <a href="programs.html#technologique" class="btn-outline">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actualités -->
+    <section class="news section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Actualités Récentes</h2>
+                <p>Découvrez les dernières nouvelles du collège</p>
+                <a href="news.html" class="btn-link">Voir toutes les actualités <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="images/remise de diplome.jpg" alt="Remise des diplômes">
+                        <span class="news-date">15 Juin 2023</span>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="news-article.html">Cérémonie de Remise des Diplômes 2023</a></h3>
+                        <p>Félicitations à nos 120 diplômés qui ont brillamment achevé leur parcours au Collège Moderne cette année.</p>
+                        <a href="news-article.html" class="btn-read">Lire la suite</a>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="images/robotique.jpg" alt="Projet robotique">
+                        <span class="news-date">2 Juin 2023</span>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="news-article.html">Victoire au Concours Régional de Robotique</a></h3>
+                        <p>Notre équipe de robotique a remporté le premier prix avec leur projet innovant d'assistance aux personnes âgées.</p>
+                        <a href="news-article.html" class="btn-read">Lire la suite</a>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="images/des-ecoliers-dans-le-style-de-l-art-numerique-pour-la-journee-de-l-education.jpg" alt="Échange scolaire">
+                        <span class="news-date">20 Mai 2023</span>
+                    </div>
+                    <div class="news-content">
+                        <h3><a href="news-article.html">Échange Culturel avec le Japon</a></h3>
+                        <p>15 élèves ont participé à un échange de 3 semaines avec notre établissement partenaire à Tokyo.</p>
+                        <a href="news-article.html" class="btn-read">Lire la suite</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="testimonials section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Témoignages</h2>
+                <p>Ce que disent nos élèves et parents</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <p>"Le Collège Moderne a offert à mon enfant un environnement stimulant où il a pu développer à la fois ses compétences académiques et son esprit critique."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/remise de diplome.jpg" alt="Parent d'élève">
+                        <div>
+                            <h4>Marie Dupont</h4>
+                            <span>Parent d'élève</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Les professeurs sont dévoués et les méthodes pédagogiques modernes. J'ai particulièrement apprécié les projets interdisciplinaires."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="../assets/images/student-1.jpg" alt="Ancien élève">
+                        <div>
+                            <h4>Thomas Martin</h4>
+                            <span>Ancien élève, promotion 2022</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"L'équilibre entre travail académique et activités parascolaires est parfait. Mon fils a trouvé sa passion pour le théâtre grâce aux ateliers proposés."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="../assets/images/parent-2.jpg" alt="Parent d'élève">
+                        <div>
+                            <h4>Sophie Leroy</h4>
+                            <span>Parent d'élève</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-indicators"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Inscription -->
+    <section class="cta section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à nous rejoindre ?</h2>
+                <p>Les inscriptions pour l'année scolaire 2023-2024 sont ouvertes. Contactez-nous pour plus d'informations ou pour planifier une visite.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn">Nous contacter</a>
+                    <a href="#" class="btn-outline">Procédure d'inscription</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Collège Moderne</h3>
+                    <p>123 Avenue de l'Éducation<br>75000 Paris, France</p>
+                    <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@collegemoderne.fr</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Horaires</h3>
+                    <p>Lundi - Vendredi: 8h00 - 18h00</p>
+                    <p>Samedi: 9h00 - 12h00</p>
+                    <p>Dimanche: Fermé</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="programs.html">Formations</a></li>
+                        <li><a href="news.html">Actualités</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Réseaux sociaux</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <div class="newsletter">
+                        <h4>Newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Votre email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.99144060821!2d2.292292615509614!3d48.85837360866186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1623257429621!5m2!1sfr!2sfr" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                
+                <div class="copyright">
+                    <p>&copy; 2023 Collège Moderne. Tous droits réservés.</p>
+                    <div class="legal-links">
+                        <a href="#">Mentions légales</a>
+                        <a href="#">Politique de confidentialité</a>
+                        <a href="#">Conditions d'utilisation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script src="carousel.js"></script>
+    <script src="darkmode.js"></script>
+</body>
+</html>
